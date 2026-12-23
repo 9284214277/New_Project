@@ -23,6 +23,7 @@ public class Webtable_baseclass {
 //	}
 	 WebDriver driver;
 
+
 	@BeforeClass
 	public void launchBrowser() throws IOException {
 
@@ -30,6 +31,7 @@ public class Webtable_baseclass {
 		try (FileInputStream input = new FileInputStream("src/test/resources/Property.properties");) {
 			pro.load(input);
 		}
+		System.out.println("system of this");
 		String url1 = pro.getProperty("WebTableURL");
 		WebDriverManager.chromedriver().setup();
 
