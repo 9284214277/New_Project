@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Suite" parallel="classes" thread-count="2">
+
+    <test name="Test">
+        <classes>
+            <class name="TestClasses.Test_class"/>
+             <class name="TestClasses.Footer_TestClass"/>
+             <class name="WebTable_TestClasses.webtable"/>
+        </classes>
+    </test>
+    
+    <!--<test name="Test1">
+        <classes>
+            <class name="TestClasses.Footer_TestClass"/>
+        </classes>
+    </test>-->
+    
+   <!-- <test name="Test1">
+        <classes>
+            <class name="WebTable_TestClasses.webtable"/>
+        </classes>
+    </test>-->
+
+</suite>

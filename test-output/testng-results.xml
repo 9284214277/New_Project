@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="3" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-10T20:18:58 IST" name="Suite" finished-at="2026-12-10T20:19:24 IST" duration-ms="26642">
+    <groups>
+    </groups>
+    <test started-at="2026-12-10T20:18:58 IST" name="Test" finished-at="2026-12-10T20:19:24 IST" duration-ms="26642">
+      <class name="TestClasses.Test_class">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:TestClasses.Test_class@61322f9d]" started-at="2026-12-10T20:18:58 IST" name="launchBrowser" finished-at="2026-12-10T20:19:03 IST" duration-ms="5396" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method is-config="true" signature="methodname()[pri:0, instance:TestClasses.Test_class@61322f9d]" started-at="2026-12-10T20:19:03 IST" name="methodname" finished-at="2026-12-10T20:19:03 IST" duration-ms="79" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodname -->
+        <test-method signature="Homepage()[pri:0, instance:TestClasses.Test_class@61322f9d]" started-at="2026-12-10T20:19:03 IST" name="Homepage" finished-at="2026-12-10T20:19:05 IST" duration-ms="1890" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Homepage -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:TestClasses.Test_class@61322f9d]" started-at="2026-12-10T20:19:05 IST" name="captureScreenshot" finished-at="2026-12-10T20:19:05 IST" duration-ms="8" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Homepage status=SUCCESS method=Test_class.Homepage()[pri:0, instance:TestClasses.Test_class@61322f9d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method is-config="true" signature="methodname()[pri:0, instance:TestClasses.Test_class@61322f9d]" started-at="2026-12-10T20:19:05 IST" name="methodname" finished-at="2026-12-10T20:19:05 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodname -->
+        <test-method signature="verifyContactUs()[pri:0, instance:TestClasses.Test_class@61322f9d]" started-at="2026-12-10T20:19:05 IST" name="verifyContactUs" finished-at="2026-12-10T20:19:08 IST" duration-ms="3131" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[UI error found: Error sending data: expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: UI error found: Error sending data: expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at TestClasses.Test_class.verifyContactUs(Test_class.java:96)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyContactUs -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:TestClasses.Test_class@61322f9d]" started-at="2026-12-10T20:19:08 IST" name="captureScreenshot" finished-at="2026-12-10T20:19:09 IST" duration-ms="323" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyContactUs status=FAILURE method=Test_class.verifyContactUs()[pri:0, instance:TestClasses.Test_class@61322f9d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClasses.Test_class@61322f9d]" started-at="2026-12-10T20:19:09 IST" name="closeBrowser" finished-at="2026-12-10T20:19:09 IST" duration-ms="409" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- TestClasses.Test_class -->
+      <class name="WebTable_TestClasses.webtable">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:WebTable_TestClasses.webtable@4c178a76]" started-at="2026-12-10T20:19:09 IST" name="launchBrowser" finished-at="2026-12-10T20:19:13 IST" duration-ms="3497" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="testclass()[pri:0, instance:WebTable_TestClasses.webtable@4c178a76]" started-at="2026-12-10T20:19:13 IST" name="testclass" finished-at="2026-12-10T20:19:23 IST" duration-ms="10122" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testclass -->
+        <test-method is-config="true" signature="methodcall()[pri:0, instance:WebTable_TestClasses.webtable@4c178a76]" started-at="2026-12-10T20:19:13 IST" name="methodcall" finished-at="2026-12-10T20:19:13 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodcall -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:WebTable_TestClasses.webtable@4c178a76]" started-at="2026-12-10T20:19:23 IST" name="closeBrowser" finished-at="2026-12-10T20:19:23 IST" duration-ms="453" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- WebTable_TestClasses.webtable -->
+      <class name="TestClasses.Footer_TestClass">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:TestClasses.Footer_TestClass@b2c9a9c]" started-at="2026-12-10T20:18:58 IST" name="launchBrowser" finished-at="2026-12-10T20:19:03 IST" duration-ms="5593" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method is-config="true" signature="Methodname()[pri:0, instance:TestClasses.Footer_TestClass@b2c9a9c]" started-at="2026-12-10T20:19:03 IST" name="Methodname" finished-at="2026-12-10T20:19:03 IST" duration-ms="14" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Methodname -->
+        <test-method signature="testclass()[pri:0, instance:TestClasses.Footer_TestClass@b2c9a9c]" started-at="2026-12-10T20:19:03 IST" name="testclass" finished-at="2026-12-10T20:19:24 IST" duration-ms="20676" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testclass -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClasses.Footer_TestClass@b2c9a9c]" started-at="2026-12-10T20:19:24 IST" name="closeBrowser" finished-at="2026-12-10T20:19:24 IST" duration-ms="319" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- TestClasses.Footer_TestClass -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
